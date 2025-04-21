@@ -1,9 +1,10 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
 const DoctorCard = ({ doctor }) => {
-    const { doctorImage, availableDays, experience, name, education, registrationNumber } = doctor;
+    const { id, doctorImage, availableDays, experience, name, education, registrationNumber } = doctor;
 
     const today = new Date().getDay();
     const todayName = days[today];
@@ -31,7 +32,9 @@ const DoctorCard = ({ doctor }) => {
                 <span className='text-[#0F0F0FB3] font-bold border-2 px-1 rounded-full text-xs'>R</span>
                 <p className='text-[#0F0F0FB3] text-sm font-medium'>Reg No: {registrationNumber}</p>
             </div>
-            <button className='btn border text-blue-600 text-xl border-blue-600 rounded-4xl bg-white'> View Details</button>
+            <Link to = {`/doctorsDetails/${id}`}>
+                <button className='btn border text-blue-600 text-xl border-blue-600 rounded-4xl bg-white w-full'> View Details</button>
+            </Link>
         </div>
     );
 };

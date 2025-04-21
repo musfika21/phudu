@@ -37,7 +37,8 @@ const DoctorsContainer = ({doctorsData}) => {
                             window.scrollTo(0, 730);
                         }
                     }}
-                    className='bg-[#176AE5] font-medium text-white px-6 py-3 rounded-4xl text-lg my-8'>{showAll ? "Show Less Doctors" : "Show All Doctors"}</button>
+                    className='bg-[#176AE5] font-medium text-white px-6 py-3 rounded-4xl text-lg my-8'>{showAll ? "Show Less Doctors" : "Show All Doctors"}
+                </button>
             </div>
         </>
     );
