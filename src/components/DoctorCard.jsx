@@ -19,7 +19,7 @@ const DoctorCard = ({ doctor }) => {
             {/* buttons */}
             <div className='pl-5'>
                 <button className={`btn btn-sm ${isMatched ? 'bg-green-200 text-green-600 border-green-500 rounded-4xl' : 'bg-red-200 text-red-600 border-red-500 rounded-4xl'} mr-3`}>
-                    {isMatched ? 'Available Today' : 'Uvailable Today'}
+                    {isMatched ? 'Available Today' : 'Unavailable Today'}
                 </button>
                 <button className='btn btn-sm bg-blue-100 text-blue-500 border-blue-600 rounded-4xl'>{experience}+ Experience</button>
             </div>
