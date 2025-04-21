@@ -23,7 +23,9 @@ export const router = createBrowserRouter([
             },
             {
                 path: '/blogs',
-                Component: Blogs
+                Component: Blogs,
+                hydrateFallbackElement: <p>Loading, Please wait for a while...</p>,
+                loader: () => fetch('/blogsData.json')
             }
         ]
     }

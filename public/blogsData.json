@@ -1,0 +1,32 @@
+[
+    {
+      "id": "q1-2025-04-20",
+      "question": "What is useState and how does it work in React?",
+      "answer": "useState is a React Hook that allows functional components to manage state. It returns an array with two elements: the current state value and a function to update it. When the update function is called, React re-renders the component with the new state value. Example: `const [count, setCount] = useState(0);` initializes a state variable `count` with a value of 0, and `setCount` updates it.",
+      "addedDate": "2025-04-20"
+    },
+    {
+      "id": "q2-2025-04-20",
+      "question": "What is the purpose of useEffect in React?",
+      "answer": "useEffect is a React Hook used to handle side effects in functional components, such as data fetching, subscriptions, or DOM manipulations. It runs after the component renders and can be configured to run on specific state or prop changes using a dependency array. Example: `useEffect(() => { fetchData(); }, [dependency]);` runs `fetchData` when `dependency` changes.",
+      "addedDate": "2025-04-19"
+    },
+    {
+      "id": "q3-2025-04-20",
+      "question": "What is a custom hook in React and when should you use one?",
+      "answer": "A custom hook is a reusable JavaScript function in React that uses built-in hooks (like useState or useEffect) to encapsulate logic. It starts with 'use' (e.g., `useFetch`) and is used to share logic across components. Use custom hooks when you have repeated logic, such as data fetching or form handling, to keep components clean and maintainable.",
+      "addedDate": "2025-04-18"
+    },
+    {
+      "id": "q4-2025-04-20",
+      "question": "Difference between controlled and uncontrolled components? Which one is better?",
+      "answer": "Controlled components have their form data managed by React state (e.g., using `value` and `onChange` for an input). Uncontrolled components store form data in the DOM and are accessed via refs. Controlled components offer better control and validation, while uncontrolled are simpler for basic forms. Controlled components are generally preferred for complex forms due to React's state management, but neither is universally better—it depends on the use case.",
+      "addedDate": "2025-04-17"
+    },
+    {
+      "id": "q5-2025-04-20",
+      "question": "Tell us something about useFormStatus() (explore and explain)",
+      "answer": "useFormStatus is a React Hook introduced in React 19 to track the status of a form submission in a component. It must be used within a `<form>` or a component rendered inside a form and returns an object with properties like `pending` (boolean indicating if the form is submitting), `data` (FormData object), `method` (e.g., 'get' or 'post'), and `action` (the form's action). It’s useful for showing loading states or handling form submissions without managing state manually. Example: `const { pending } = useFormStatus(); return <button disabled={pending}>Submit</button>;`. It simplifies form handling in server components or when using React’s `action` prop.",
+      "addedDate": "2025-04-16"
+    }
+  ]

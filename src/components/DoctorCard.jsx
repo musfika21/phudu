@@ -12,13 +12,13 @@ const DoctorCard = ({ doctor }) => {
 
     return (
         <div className='bg-white flex flex-col rounded-3xl p-4'>
-            <div className='w-50 mx-auto py-3'>
-                <img className='' src={doctorImage} alt="" />
+            <div className='w-60 mx-auto py-3 bg-[#1e1e1e15] mb-4 rounded-4xl border border-blue-200'>
+                <img className='w-40 rounded-full mx-auto' src={doctorImage} alt="" />
             </div>
             {/* buttons */}
             <div className='pl-5'>
                 <button className={`btn btn-sm ${isMatched ? 'bg-green-200 text-green-600 border-green-500 rounded-4xl' : 'bg-red-200 text-red-600 border-red-500 rounded-4xl'} mr-3`}>
-                    {isMatched ? 'Available Today' : 'Not Available Today'}
+                    {isMatched ? 'Available Today' : 'Uvailable Today'}
                 </button>
                 <button className='btn btn-sm bg-blue-100 text-blue-500 border-blue-600 rounded-4xl'>{experience}+ Experience</button>
             </div>
