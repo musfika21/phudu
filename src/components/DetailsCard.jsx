@@ -5,7 +5,7 @@ import { ToastContainer } from 'react-toastify';
 
 const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const DetailsCard = ({ doctor }) => {
-    // console.log(doctor)
+
     const { doctorImage, name, education, collegeName, registrationNumber, availableDays, consultationFee, workingPlace } = doctor;
 
     const today = new Date().getDay();
@@ -13,7 +13,7 @@ const DetailsCard = ({ doctor }) => {
 
     const isMatched = availableDays.includes(todayName);
 
-    const handleBooking = () =>{
+    const handleBooking = () => {
         addBooking(doctor);
         ;
     }
@@ -69,15 +69,15 @@ const DetailsCard = ({ doctor }) => {
                 <div className='flex items-center justify-between'>
                     <p className='font-medium'>Availability</p>
                     <button className={`btn btn-sm ${isMatched ? 'bg-green-200 text-green-600 border-green-500 rounded-4xl' : 'bg-red-200 text-red-600 border-red-500 rounded-4xl'} mr-3`}>
-                    {isMatched ? 'Doctor Available Today' : 'Doctor Unavailable Today'}
+                        {isMatched ? 'Doctor Available Today' : 'Doctor Unavailable Today'}
                     </button>
                 </div>
 
                 <div className='border border-[#0F0F0F33] border-dashed my-2 lg:my-3'></div>
-                
+
                 <p className='btn bg-[#FFA0001A] text-[#FFA000] border-none rounded-4xl my-3'><ShieldAlert className=' text-[#FFA000]' /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
 
-                <ToastContainer/>
+                <ToastContainer />
                 <button
                     onClick={() => handleBooking()}
                     className='bg-[#176AE5] font-medium text-white px-6 py-3 rounded-4xl text-lg w-full mt-5 cursor-pointer'>Book an Appointment

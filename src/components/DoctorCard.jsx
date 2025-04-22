@@ -32,7 +32,7 @@ const DoctorCard = ({ doctor }) => {
                 <span className='text-[#0F0F0FB3] font-bold border-2 px-1 rounded-full text-xs'>R</span>
                 <p className='text-[#0F0F0FB3] text-sm font-medium'>Reg No: {registrationNumber}</p>
             </div>
-            <Link to = {`/doctorsDetails/${id}`}>
+            <Link to={`/doctorsDetails/${id}`}>
                 <button className='btn border text-blue-600 text-xl border-blue-600 rounded-4xl bg-white w-full'> View Details</button>
             </Link>
         </div>

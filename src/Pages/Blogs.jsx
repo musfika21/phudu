@@ -5,7 +5,6 @@ import Blog from '../components/Blog';
 const Blogs = () => {
 
     const blogsData = useLoaderData();
-    // console.log(blogsData)
 
     return (
         <>

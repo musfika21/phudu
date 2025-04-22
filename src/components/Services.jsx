@@ -13,7 +13,6 @@ const Services = () => {
             <div className='grid grid-cols-2 lg:grid-cols-4 gap-5 pb-15'>
                 <div className='bg-white rounded-2xl p-4 md:p-6 lg:p-8'>
                     <img src={doctorsImg} alt="" />
-                    {/* <h1 className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>467+</h1> */}
                     <p className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>
                         <CountUp
                             end={199}
@@ -31,34 +30,52 @@ const Services = () => {
 
                 <div className='bg-white rounded-2xl p-4 md:p-6 lg:p-8'>
                     <img src={ratingImg} alt="" />
-                    {/* <h1 className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>467+</h1> */}
-                    <CountUp
-                        className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'
-                        start={0}
-                        end={467}
-                        duration={3} />
+                    <p className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>
+                        <CountUp
+                            end={467}
+                            duration={5}
+                            start={0}
+                            suffix="+"
+                            enableScrollSpy
+                            scrollSpyDelay={500}
+                        >
+                            {({ countUpRef }) => <span ref={countUpRef} />}
+                        </CountUp>
+                    </p>
                     <p className='text-[#0F0F0F99] md:text-lg text-xl font-medium mt-4'>Total Reviews</p>
                 </div>
 
                 <div className='bg-white rounded-2xl p-4 md:p-6 lg:p-8'>
                     <img src={patientImg} alt="" />
-                    {/* <h1 className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>467+</h1> */}
-                    <CountUp
-                        className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'
-                        start={0}
-                        end={1900}
-                        duration={3} />
+                    <p className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>
+                        <CountUp
+                            end={1900}
+                            duration={5}
+                            start={0}
+                            suffix="+"
+                            enableScrollSpy
+                            scrollSpyDelay={500}
+                        >
+                            {({ countUpRef }) => <span ref={countUpRef} />}
+                        </CountUp>
+                    </p>
                     <p className='text-[#0F0F0F99] md:text-lg text-xl font-medium mt-4'>Total Patients</p>
                 </div>
 
                 <div className='bg-white rounded-2xl p-4 md:p-6 lg:p-8'>
                     <img src={staffImg} alt="" />
-                    {/* <h1 className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>467+</h1> */}
-                    <CountUp
-                        className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'
-                        start={0}
-                        end={300}
-                        duration={3} />
+                    <p className='text-3xl md:text-4xl lg:text-6xl font-bold my-3'>
+                        <CountUp
+                            end={300}
+                            duration={5}
+                            start={0}
+                            suffix="+"
+                            enableScrollSpy
+                            scrollSpyDelay={500}
+                        >
+                            {({ countUpRef }) => <span ref={countUpRef} />}
+                        </CountUp>
+                    </p>
                     <p className='text-[#0F0F0F99] md:text-lg text-xl font-medium mt-4'>Total Staffs</p>
                 </div>
 

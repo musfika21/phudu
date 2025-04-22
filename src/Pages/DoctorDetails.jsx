@@ -5,21 +5,19 @@ import DetailsCard from '../components/DetailsCard';
 const DoctorDetails = () => {
 
     const detailsData = useLoaderData();
-    // console.log(detailsData)
+
     const params = useParams();
-    // console.log(params)
 
     const doctor = detailsData.find((doc) => doc.id === params.id);
 
-    // console.log(doctor)
     return (
         <>
             <div className='bg-white py-15 rounded-2xl mb-10'>
                 <h3 className='text-5xl text-center font-bold mb-5 text-[#0F0F0F]'>Doctor's Profile Details</h3>
                 <p className='text-[#0F0F0FAA] w-4/5 mx-auto text-center pb-5'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. </p>
             </div>
-            <DetailsCard 
-                doctor = {doctor}
+            <DetailsCard
+                doctor={doctor}
             />
         </>
     );

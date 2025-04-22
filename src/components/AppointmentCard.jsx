@@ -1,8 +1,6 @@
-import React from 'react';
+const AppointmentCard = ({ singleBooking, handleCancelBooking }) => {
 
-const AppointmentCard = ({singleBooking}) => {
-    // console.log(singleBooking)
-    const{ name, education, consultationFee } = singleBooking;
+    const { id, name, education, consultationFee } = singleBooking;
 
     return (
         <>
@@ -17,7 +15,10 @@ const AppointmentCard = ({singleBooking}) => {
 
                 <div className='border border-[#0F0F0F33] border-dashed my-2 lg:my-3'></div>
 
-                <button className='btn border-red-500 bg-white text-red-500 font-medium w-full rounded-3xl hover:text-white hover:bg-red-500'>Cancel Appointment</button>
+                <button
+                    onClick={() => handleCancelBooking(id, name)}
+                    className='btn border-red-500 bg-white text-red-500 font-medium w-full rounded-3xl hover:text-white hover:bg-red-500'>Cancel Appointment
+                </button>
             </div>
         </>
     );

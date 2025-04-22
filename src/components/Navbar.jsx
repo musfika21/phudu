@@ -17,21 +17,21 @@ const Navbar = () => {
                         <ul
                             tabIndex={0}
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                            <li><NavLink 
-                                className={({isActive}) =>
-                                isActive? "underline" : ''} 
+                            <li><NavLink
+                                className={({ isActive }) =>
+                                    isActive ? "underline" : ''}
                                 to='/'>Home</NavLink></li>
                             <li><NavLink
-                                className={({isActive}) =>
-                                    isActive? "underline underline-offset-8" : ''} 
+                                className={({ isActive }) =>
+                                    isActive ? "underline underline-offset-8" : ''}
                                 to='/myBookings'>My Bookings</NavLink></li>
                             <li><NavLink
-                                className={({isActive}) =>
-                                    isActive? "underline underline-offset-8" : ''} 
+                                className={({ isActive }) =>
+                                    isActive ? "underline underline-offset-8" : ''}
                                 to='/blogs'>Blogs</NavLink></li>
                             <li><NavLink
-                                className={({isActive}) =>
-                                    isActive? "underline underline-offset-8" : ''} 
+                                className={({ isActive }) =>
+                                    isActive ? "underline underline-offset-8" : ''}
                             >Contact Us</NavLink></li>
                         </ul>
                     </div>
@@ -40,17 +40,17 @@ const Navbar = () => {
                 </div>
                 <div>
                     <ul className='hidden lg:flex gap-10 text-lg'>
-                        <li><NavLink 
-                            className={({isActive}) =>
-                                isActive? "underline underline-offset-8" : ''} 
+                        <li><NavLink
+                            className={({ isActive }) =>
+                                isActive ? "underline underline-offset-8" : ''}
                             to='/'>Home</NavLink></li>
                         <li><NavLink
-                            className={({isActive}) =>
-                                isActive? "underline underline-offset-8" : ''}  
+                            className={({ isActive }) =>
+                                isActive ? "underline underline-offset-8" : ''}
                             to='/myBookings'>My Bookings</NavLink></li>
                         <li><NavLink
-                            className={({isActive}) =>
-                                isActive? "underline underline-offset-8" : ''} 
+                            className={({ isActive }) =>
+                                isActive ? "underline underline-offset-8" : ''}
                             to='/blogs'>Blogs</NavLink></li>
                         <li><NavLink
                         >Contact Us</NavLink></li>
@@ -61,11 +61,6 @@ const Navbar = () => {
                 </div>
             </nav>
         </div>
-
-
-
-
-
     );
 };
 
