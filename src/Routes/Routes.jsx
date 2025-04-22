@@ -15,23 +15,25 @@ export const router = createBrowserRouter([
             {
                 path: '/',
                 Component: Home,
-                hydrateFallbackElement: <p>Loading, Please wait for a while...</p>,
+                hydrateFallbackElement: <span className="loading loading-bars loading-xl"></span>,
                 loader: () => fetch('/doctorsData.json')
             },
             {
                 path: '/doctorsDetails/:id',
                 Component: DoctorDetails,
-                hydrateFallbackElement: <p>Loading, Please wait for a while...</p>,
+                hydrateFallbackElement: <span className="loading loading-bars loading-xl"></span>,
                 loader: () => fetch('/doctorsData.json')
             },
             {
                 path: '/myBookings',
-                Component: MyBooking
+                Component: MyBooking,
+                hydrateFallbackElement: <span className="loading loading-bars loading-xl"></span>,
+                loader: () => fetch('/doctorsData.json')
             },
             {
                 path: '/blogs',
                 Component: Blogs,
-                hydrateFallbackElement: <p>Loading, Please wait for a while...</p>,
+                hydrateFallbackElement: <span className="loading loading-bars loading-xl"></span>,
                 loader: () => fetch('/blogsData.json')
             }
         ]

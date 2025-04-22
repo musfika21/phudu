@@ -1,5 +1,7 @@
 import { ShieldAlert } from 'lucide-react';
 import React from 'react';
+import { addBooking } from '../utils';
+import { ToastContainer } from 'react-toastify';
 
 const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const DetailsCard = ({ doctor }) => {
@@ -10,6 +12,11 @@ const DetailsCard = ({ doctor }) => {
     const todayName = days[today];
 
     const isMatched = availableDays.includes(todayName);
+
+    const handleBooking = () =>{
+        addBooking(doctor);
+        ;
+    }
 
     return (
         <>
@@ -55,12 +62,12 @@ const DetailsCard = ({ doctor }) => {
             </div>
             {/* appointment booking card */}
             <div className='bg-white gap-10 p-10 rounded-2xl items-center'>
-                <h1>Boon an Appointment</h1>
+                <h1 className='text-2xl font-bold text-center'>Book an Appointment</h1>
 
                 <div className='border border-[#0F0F0F33] border-dashed my-2 lg:my-3'></div>
 
                 <div className='flex items-center justify-between'>
-                    <p>Availability</p>
+                    <p className='font-medium'>Availability</p>
                     <button className={`btn btn-sm ${isMatched ? 'bg-green-200 text-green-600 border-green-500 rounded-4xl' : 'bg-red-200 text-red-600 border-red-500 rounded-4xl'} mr-3`}>
                     {isMatched ? 'Doctor Available Today' : 'Doctor Unavailable Today'}
                     </button>
@@ -70,7 +77,11 @@ const DetailsCard = ({ doctor }) => {
                 
                 <p className='btn bg-[#FFA0001A] text-[#FFA000] border-none rounded-4xl my-3'><ShieldAlert className=' text-[#FFA000]' /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
 
-                <button className='bg-[#176AE5] font-medium text-white px-6 py-3 rounded-4xl text-lg w-full mt-5'>Book an Appointment</button>
+                <ToastContainer/>
+                <button
+                    onClick={() => handleBooking()}
+                    className='bg-[#176AE5] font-medium text-white px-6 py-3 rounded-4xl text-lg w-full mt-5 cursor-pointer'>Book an Appointment
+                </button>
             </div>
         </>
     );

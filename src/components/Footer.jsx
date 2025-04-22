@@ -7,7 +7,7 @@ import { FaLinkedin } from "react-icons/fa";
 import { FaYoutube } from "react-icons/fa";
 
 const Footer = () => {
-    return ( 
+    return (
         <div className='py-10'>
             <div className='flex items-center gap-3 justify-center mb-10'>
                 <img className='h-8' src={logoImg} />
@@ -15,9 +15,12 @@ const Footer = () => {
             </div>
             <div className='mb-8'>
                 <ul className='flex gap-10 justify-center'>
-                    <li><NavLink to = '/'>Home</NavLink></li>
-                    <li><NavLink to = '/myBookings'>My Bookings</NavLink></li>
-                    <li><NavLink to = '/blogs'>Blogs</NavLink></li>
+                    <li><NavLink className={({ isActive }) =>
+                        isActive ? "underline underline-offset-8" : ''} to='/'>Home</NavLink></li>
+                    <li><NavLink className={({ isActive }) =>
+                        isActive ? "underline underline-offset-8" : ''} to='/myBookings'>My Bookings</NavLink></li>
+                    <li><NavLink className={({ isActive }) =>
+                        isActive ? "underline underline-offset-8" : ''} to='/blogs'>Blogs</NavLink></li>
                     <li><NavLink>Contact Us</NavLink></li>
                 </ul>
             </div>
@@ -26,7 +29,7 @@ const Footer = () => {
                 <li className='text-blue-500'><a className='text-2xl' target='blank' href="https://www.facebook.com/"><FaFacebook /></a></li>
                 <li className='text-rose-400'><a className='text-2xl' target='blank' href="https://github.com/programminghero1"><FaGithubAlt /></a></li>
                 <li className='text-sky-600'><a className='text-2xl' target='blank' href="https://www.linkedin.com/feed/"><FaLinkedin /></a></li>
-                <li className='text-red-500'><a className='text-2xl' target='blank' href="https://www.youtube.com/"><FaYoutube/></a></li>
+                <li className='text-red-500'><a className='text-2xl' target='blank' href="https://www.youtube.com/"><FaYoutube /></a></li>
             </ul>
         </div>
     );
