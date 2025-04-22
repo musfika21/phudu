@@ -36,6 +36,11 @@ export const router = createBrowserRouter([
                 hydrateFallbackElement: <span className="loading loading-bars loading-xl"></span>,
                 loader: () => fetch('/blogsData.json')
             }
+            
         ]
+    },
+    {
+        path: '/contactUs',
+        Component: ErrorPage,
     }
 ])

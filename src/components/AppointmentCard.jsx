@@ -1,6 +1,6 @@
 const AppointmentCard = ({ singleBooking, handleCancelBooking }) => {
 
-    const { id, name, education, consultationFee } = singleBooking;
+    const { id, name, education, consultationFee, specialty } = singleBooking;
 
     return (
         <>
@@ -8,7 +8,8 @@ const AppointmentCard = ({ singleBooking, handleCancelBooking }) => {
                 <div className='flex items-center justify-between'>
                     <div>
                         <h3 className='text-xl font-medium'>{name}</h3>
-                        <p className='text-[#0F0F0F99] font-medium'>{education}</p>
+                        <p className='text-[#0F0F0F99] font-medium my-1'>{education}</p>
+                        <p className='text-[#0F0F0F99] font-medium'>{specialty}</p>
                     </div>
                     <p className='text-[#0F0F0F99] font-medium'>Appointment Fee: {consultationFee} Taka + Vat</p>
                 </div>

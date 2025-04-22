@@ -32,6 +32,7 @@ const Navbar = () => {
                             <li><NavLink
                                 className={({ isActive }) =>
                                     isActive ? "underline underline-offset-8" : ''}
+                                to={'contactUs'}
                             >Contact Us</NavLink></li>
                         </ul>
                     </div>
@@ -53,7 +54,9 @@ const Navbar = () => {
                                 isActive ? "underline underline-offset-8" : ''}
                             to='/blogs'>Blogs</NavLink></li>
                         <li><NavLink
-                        >Contact Us</NavLink></li>
+                            className={({ isActive }) =>
+                                isActive ? "underline underline-offset-8" : ''}
+                            to='contactUs'>Contact Us</NavLink></li>
                     </ul>
                 </div>
                 <div>
