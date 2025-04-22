@@ -5,6 +5,7 @@ import MyBooking from "../Pages/MyBooking";
 import Blogs from "../Pages/Blogs";
 import ErrorPage from "../Pages/ErrorPage";
 import DoctorDetails from "../Pages/DoctorDetails";
+import ErrorDoctor from "../Pages/ErrorDoctor";
 
 export const router = createBrowserRouter([
     {
@@ -21,6 +22,7 @@ export const router = createBrowserRouter([
             {
                 path: '/doctorsDetails/:id',
                 Component: DoctorDetails,
+                errorElement: <ErrorDoctor/>,
                 hydrateFallbackElement: <span className="loading loading-bars loading-xl"></span>,
                 loader: () => fetch('/doctorsData.json')
             },

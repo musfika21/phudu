@@ -5,7 +5,7 @@ const AppointmentCard = ({ singleBooking, handleCancelBooking }) => {
     return (
         <>
             <div className='bg-white rounded-3xl my-4 p-6'>
-                <div className='flex items-center justify-between'>
+                <div className='flex flex-col md:flex-row items-center justify-between'>
                     <div>
                         <h3 className='text-xl font-medium'>{name}</h3>
                         <p className='text-[#0F0F0F99] font-medium my-1'>{education}</p>
