@@ -6,14 +6,14 @@ export const getBookings = () => {
     return [];
 }
 
-export const addBooking = (booking) => {
+export const addBooking = (booking, name) => {
     const bookedItems = getBookings();
 
     const isExist = bookedItems.find((b) => b.id === booking.id)
     if (isExist) {
-        return toast.error('You already booked this');
+        return toast.error(`You have already booked ${name}`);
     } else {
-        toast.success(`booking appointment added successfully`)
+        toast.success(`Booking Appointment with ${name} added successfully`)
         bookedItems.push(booking);
     }
 

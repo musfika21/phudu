@@ -14,8 +14,7 @@ const DetailsCard = ({ doctor }) => {
     const isMatched = availableDays.includes(todayName);
 
     const handleBooking = () => {
-        addBooking(doctor);
-        ;
+        addBooking(doctor, name);
     }
 
     return (
