@@ -76,7 +76,7 @@ const DetailsCard = ({ doctor }) => {
 
                 <p className='btn bg-[#FFA0001A] text-[#FFA000] border-none rounded-4xl my-3'><ShieldAlert className=' text-[#FFA000]' /> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
 
-                <ToastContainer />
+                
                 <button
                     onClick={() => handleBooking()}
                     className='bg-[#176AE5] font-medium text-white px-6 py-3 rounded-4xl text-lg w-full mt-5 cursor-pointer'>Book an Appointment
