@@ -21,8 +21,8 @@ const DetailsCard = ({ doctor }) => {
     return (
         <>
             <div className='bg-white flex flex-col lg:flex-row gap-10 p-10 rounded-2xl items-center mb-10'>
-                <div>
-                    <img src={doctorImage} />
+                <div className=''>
+                    <img className='w-100' src={doctorImage} />
                 </div>
                 <div className='flex-1'>
                     <h3 className='text-2xl md:text-3xl lg:text-4xl font-bold'>{name}</h3>

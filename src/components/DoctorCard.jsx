@@ -13,8 +13,8 @@ const DoctorCard = ({ doctor }) => {
 
     return (
         <div className='bg-white flex flex-col rounded-3xl p-4'>
-            <div className='w-60 mx-auto py-3 bg-[#1e1e1e15] mb-4 rounded-4xl border border-blue-200'>
-                <img className='w-40 rounded-full mx-auto' src={doctorImage} alt="" />
+            <div className='mx-auto mb-4'>
+                <img className='rounded-2xl' src={doctorImage} alt="" />
             </div>
             {/* buttons */}
             <div className='pl-5'>

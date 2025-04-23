@@ -1,7 +1,7 @@
 [
   {
       "id": "DOC001",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/35kSDmxW/doc1.jpg",
       "name": "Dr. John Smith",
       "education": "MBBS, MD (Cardiology)",
       "collegeName": "All India Institute of Medical Sciences, Delhi",
@@ -14,7 +14,7 @@
   },
   {
       "id": "DOC002",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/0VWYjdnP/doc12.jpg",
       "name": "Dr. Sarah Johnson",
       "education": "MBBS, MS (Orthopedics)",
       "collegeName": "Christian Medical College, Vellore",
@@ -27,7 +27,7 @@
   },
   {
       "id": "DOC003",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/wFn2mvKS/doc4.jpg",
       "name": "Dr. Amit Patel",
       "education": "MBBS, DM (Neurology)",
       "collegeName": "Maulana Azad Medical College, Delhi",
@@ -40,7 +40,7 @@
   },
   {
       "id": "DOC004",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/5WLdFWCt/doc10.jpg",
       "name": "Dr. Emily Chen",
       "education": "MBBS, MD (Pediatrics)",
       "collegeName": "Grant Medical College, Mumbai",
@@ -53,7 +53,7 @@
   },
   {
       "id": "DOC005",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/Gf7BbqtJ/doc-6.jpg",
       "name": "Dr. Michael Brown",
       "education": "MBBS, MS (General Surgery)",
       "collegeName": "King George's Medical University, Lucknow",
@@ -66,7 +66,7 @@
   },
   {
       "id": "DOC006",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/LdN3fdQy/doc9.jpg",
       "name": "Dr. Priya Sharma",
       "education": "MBBS, MD (Dermatology)",
       "collegeName": "Lady Hardinge Medical College, Delhi",
@@ -79,7 +79,7 @@
   },
   {
       "id": "DOC007",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/7tbZ7xzX/doc8.jpg",
       "name": "Dr. David Lee",
       "education": "MBBS, DM (Endocrinology)",
       "collegeName": "Seth G.S. Medical College, Mumbai",
@@ -92,7 +92,7 @@
   },
   {
       "id": "DOC008",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/NnGn8kG1/doc3.jpg",
       "name": "Dr. Anjali Gupta",
       "education": "MBBS, MD (Gynecology)",
       "collegeName": "Jawaharlal Institute of Postgraduate Medical Education, Pondicherry",
@@ -105,7 +105,7 @@
   },
   {
       "id": "DOC009",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/rGj5ymqW/doc5.jpg",
       "name": "Dr. Robert Wilson",
       "education": "MBBS, MD (Oncology)",
       "collegeName": "Tata Memorial HOSPITAL, Mumbai",
@@ -118,7 +118,7 @@
   },
   {
       "id": "DOC010",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/QvncBbBG/doc11.jpg",
       "name": "Dr. Fatima Khan",
       "education": "MBBS, MS (ENT)",
       "collegeName": "Aligarh Muslim University, Aligarh",
@@ -131,7 +131,7 @@
   },
   {
       "id": "DOC011",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/G1zF17B/doc2.jpg",
       "name": "Dr. James Carter",
       "education": "MBBS, MD (Psychiatry)",
       "collegeName": "National Institute of Mental Health and Neurosciences, Bangalore",
@@ -144,7 +144,7 @@
   },
   {
       "id": "DOC012",
-      "doctorImage": "https://i.ibb.co.com/S45T4LHf/doctor-sample.png",
+      "doctorImage": "https://i.ibb.co.com/ymHbGtm0/doc6.jpg",
       "name": "Dr. Meena Reddy",
       "education": "MBBS, MD (Pulmonology)",
       "collegeName": "Osmania Medical College, Hyderabad",
